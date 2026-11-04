@@ -4,7 +4,7 @@ Dated changes that break running software, each published here as a GitHub Relea
 
 ## Follow on GitHub
 
-Click **Watch → Custom → Releases** at the top of this page, then **Apply**. GitHub then notifies you of each new Release, in your notifications or by email, depending on your GitHub settings. There is nothing to sign up for, and we don't get your email address.
+Click **Watch → Custom → Releases** at the top of this page, then **Apply**. On a narrow screen the button may be labelled **Notifications**. GitHub then notifies you of each new Release, in your notifications or by email, depending on your GitHub settings. There is nothing to sign up for, and we don't get your email address.
 
 To stop, set **Watch** back to **Participating and @mentions**.
 
