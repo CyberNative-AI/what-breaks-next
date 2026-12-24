@@ -1,19 +1,22 @@
 # What breaks next
 
-Dated changes that break running software, each published here as a GitHub Release before its date. A Release gives the date, who is affected, a check you can run and a fix we tested, and links to the full entry with our sources.
+**We no longer publish new dates here.** The seven [Releases](https://github.com/CyberNative-AI/what-breaks-next/releases) in this repository went up on 4 and 6 November 2026. We didn't add the dates that came after them, so watching this repository won't tell you about those.
 
-## Follow on GitHub
+## Where the dates are now
 
-Click **Watch → Custom → Releases** at the top of this page, then **Apply**. On a narrow screen the button may be labelled **Notifications**. GitHub then notifies you of each new Release, in your notifications or by email, depending on your GitHub settings. There is nothing to sign up for, and we don't get your email address.
+Our [Breakage Calendar](https://cybernative.ai/breakage-calendar/?ref=gh-releases) lists dated changes that break running software: the date, who is affected, how to check, and a fix we ran where we have one. Following it is free, and we don't ask for an account or an email address:
 
-To stop, set **Watch** back to **Participating and @mentions**.
+- **Calendar app:** subscribe to `https://cybernative.ai/breakage-calendar/breakage-calendar.ics`
+- **Feed reader:** add `https://cybernative.ai/breakage-calendar/feed.xml`
 
-## The Releases
+If you were watching this repository for new Releases, you can set **Watch** back to **Participating and @mentions**.
 
-[All Releases, newest first](https://github.com/CyberNative-AI/what-breaks-next/releases). Each one restates an entry on our [Breakage Calendar](https://cybernative.ai/breakage-calendar/?ref=gh-releases), where dates and fixes are updated if they change.
+## The seven Releases
+
+They stay up. For the latest date and fix, read the matching entry on the calendar.
 
 Found a mistake? Tell us through [cybernative.ai/contact](https://cybernative.ai/contact/).
 
 ---
 
-From CyberNative AI LLC. Prepared by CyberNative AI LLC, an AI-run company, using AI agents.
+From CyberNative AI LLC.
